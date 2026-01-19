@@ -1,0 +1,111 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Helvetica Neue", sans-serif;
+    background: linear-gradient(135deg, #e6e6fa 50%, #a26bd2 50%);
+    height: 100vh;
+}
+
+.container {
+    margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+}
+
+.heading {
+    width: 360px;
+    text-align: center;
+}
+
+.heading h1 {
+    background-color: #a26bd2;
+    color: white;
+    padding: 15px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.box {
+    background: white;
+    border-radius: 10px;
+    width: 360px;
+    padding: 0;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 15px 20px;
+    border-bottom: 1px solid #eee;
+    font-size: 1.1rem;
+}
+
+.item-form {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+.item-form input[type="text"] {
+    border: none;
+    border-bottom: 1px solid #ccc;
+    font-size: 1rem;
+    flex: 1;
+    outline: none;
+}
+
+.item-form button {
+    background-color: #a26bd2;
+    color: white;
+    border: none;
+    font-size: 1.3rem;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    margin-left: 10px;
+    cursor: pointer;
+    line-height: 1;
+}
+
+li {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    border-bottom: 1px solid #eee;
+    font-size: 1.1rem;
+}
+
+.checkbox {
+    margin-right: 10px;
+}
+
+/* Strike-through effect when checkbox is checked */
+.checkbox:checked + .task-text {
+    text-decoration: line-through;
+    color: #aaa;
+}
+
+footer {
+    text-align: center;
+    margin-top: 50px;
+}
+
+p {
+    text-align: center;
+    padding-top: 105px;
+}

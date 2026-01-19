@@ -1,0 +1,29 @@
+<%- include("header") -%>
+
+    <div class="container">
+        <div class="heading">
+            <h1><%= listTitle %></h1>
+        </div>
+        <div class="box">
+            <ul>
+                <% for (var i = 0; i < newListItems.length; i++) { %>
+                    <li>
+                        <input type="checkbox" class="checkbox">
+                        <span class="task-text"><%= newListItems[i] %> </span>
+                    </li>
+                <% } %>
+            </ul>
+            <form action="/" method="post" class="item-form">
+                <input type="text" name="newItem" placeholder="New Item" autocomplete="off" required>
+                <button type="submit" name="list" value=<%= listTitle %>>+</button>
+            </form>
+        </div>
+    </div>
+
+<%- include("footer") -%>
+
+
+
+
+
+   
