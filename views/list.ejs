@@ -6,16 +6,19 @@
         </div>
         <div class="box">
             <ul>
-                <% for (var i = 0; i < newListItems.length; i++) { %>
+                <% newListItems.forEach((element) => { %>
                     <li>
-                        <input type="checkbox" class="checkbox">
-                        <span class="task-text"><%= newListItems[i] %> </span>
+                        <form action="/delete" method="post">
+                            <input type="checkbox" class="checkbox" value="<%= element._id %>" onchange="this.form.submit()" name="checkbox">
+                            <span class="task-text"><%= element.name %> </span>
+                            <input type="hidden" name="listname" value="<%= listTitle %>">
+                        </form>
                     </li>
-                <% } %>
+                <% }) %>
             </ul>
             <form action="/" method="post" class="item-form">
                 <input type="text" name="newItem" placeholder="New Item" autocomplete="off" required>
-                <button type="submit" name="list" value=<%= listTitle %>>+</button>
+                <button type="submit" name="list" value="<%= listTitle %>">+</button>
             </form>
         </div>
     </div>
